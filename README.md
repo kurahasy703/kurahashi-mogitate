@@ -1,15 +1,15 @@
 ## アプリケーション名
 
-KURAHASHI-CONTACTFORM
+KURAHASHI-mogitate
 
 ## 環境構築
 
 リポジトリからダウンロード
 
 ```
-git clone git@github.com:kurahasy703/kurahashi-contactform.git
+git clone git@github.com:kurahasy703/kurahashi-mogitate.git
 
-cd kurahashi-contactform
+cd kurahashi-mogitate
 
 docker-compose up -d --build
 ```
@@ -92,14 +92,15 @@ chmod -R 777 storage bootstrap/cache
 言語/フレームワーク: PHP 8.1, Laravel 8.x
 データベース: MySQL
 インフラ: Docker / Docker Compose
-認証: Fortify
 
 ## URL
 
-お問い合わせ入力画面: /
-管理画面（ログインが必要）: /admin
-ユーザー登録画面: /register
-ログイン画面:http://localhost/login
+商品一覧: /products
+商品詳細: /products/detail/{:productId}
+商品更新: /products/{:productId}/update
+商品登録: /products/register
+商品検索: /products/search
+削除:/products/{:productId}/delete
 
 ## ER図
 
